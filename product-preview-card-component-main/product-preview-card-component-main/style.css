@@ -1,0 +1,120 @@
+/* * {
+    width: 100svw;
+    height: 100svh;
+    box-sizing: border-box;
+} */
+
+:root {
+    --primary-100:  hsl(30, 38%, 92%);
+    --primary-200: hsl(158, 36%, 37%);
+
+    --secondary-400:   hsl(0, 0%, 100%);
+    --secondary-500: hsl(228, 12%, 48%);
+    --secondary-700:  hsl(212, 21%, 14%);
+}
+
+body {
+    width: 100svw;
+    height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* padding: 10px 0 10px; */
+    overflow-x: hidden;
+    background-color: var(--primary-100);
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    padding: 34px 34px;
+    margin-left: 50px;
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 20px;
+}
+
+.wrapper {
+    display: flex;
+    align-items: right;
+    justify-content: right;
+    flex-direction: column;
+    padding-left: 20px;
+    background-color: var(--secondary-400);
+    width: 250px;
+    height: 400px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.img1 {
+    padding: 20px 0;
+    width: 250px;
+    height: 400px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+.p1 {
+    font-size: 12px;
+    font-family: verdana;
+    color: var(--secondary-500);
+    margin-top: 26px;
+}
+
+.p3 {
+    font-size: 12px;
+    font-family: verdana;
+    color: var(--secondary-500);
+    margin-top: 15px;
+}
+
+.p2 {
+    font-size: 34px;
+    margin-top: 2px;
+    font-weight: 700;
+    margin-bottom: 0;
+    font-family: 'times new roman';
+
+}
+
+.payment {
+    display: flex;
+    flex-direction: row;
+    font-size: 33px;
+    color: var(--primary-200);
+    font-weight: 700;
+    font-family: times;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+.pa {
+    text-decoration: line-through;
+    margin-left: 18px;
+    color: var(--secondary-500);
+    font-size: 15px;
+    align-content: center;
+    font-weight: 200;
+}
+
+.add {
+    margin-top: 20px;
+    font-size: 15px;
+    background-color: var(--primary-200);
+    color: var(--secondary-400);
+    padding: 14px 72px;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    border-radius: 10px;
+    font-weight: 500;
+    font-family: 'segoe ui';
+}
+
+.add:hover {
+    cursor: pointer;
+    background-color: hsl(155, 51%, 14%);
+}
